@@ -1,0 +1,13 @@
+{
+  "name": "explore-aracruz-go-inn",
+  "version": "1.0.0",
+  "description": "Guia bilíngue Explore Aracruz | Go Inn com painel administrativo seguro (/admin) e armazenamento compartilhado.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "hash-password": "node scripts/hash_password.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

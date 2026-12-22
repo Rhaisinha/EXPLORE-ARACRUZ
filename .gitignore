@@ -1,0 +1,6 @@
+.env
+data/store.json
+uploads/*
+!uploads/.gitkeep
+node_modules/
+*.tmp
